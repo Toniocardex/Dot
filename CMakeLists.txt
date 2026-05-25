@@ -24,10 +24,10 @@ if (EMSCRIPTEN)
     set_target_properties(${PROJECT_NAME} PROPERTIES SUFFIX ".html")
 
     target_link_options(${PROJECT_NAME} PRIVATE
-        "-s" "USE_GLFW=3"
-        "-s" "ASYNCIFY"
-        "-s" "TOTAL_MEMORY=67108864"
-        "-s" "ALLOW_MEMORY_GROWTH=1"
+        "-sUSE_GLFW=3"
+        "-sASYNCIFY"
+        "-sTOTAL_MEMORY=67108864"
+        "-sALLOW_MEMORY_GROWTH=1"
         "-O3"
     )
 endif()

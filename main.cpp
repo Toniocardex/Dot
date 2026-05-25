@@ -25,7 +25,7 @@ void UpdateDrawFrame()
 
 int main()
 {
-    InitWindow(screenWidth, screenHeight, "Dot - Core Engine");
+    InitWindow(screenWidth, screenHeight, "Dot.");
 
 #if defined(PLATFORM_WEB) || defined(__EMSCRIPTEN__)
     emscripten_set_main_loop(UpdateDrawFrame, 0, 1);
